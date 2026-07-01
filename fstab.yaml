@@ -15,6 +15,7 @@ mountpoints:
 mountpoints:
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 >>>>>>> 497dfb4 (Update fstab.yaml)
   /:https://aftia.sharepoint.com/sites/devPete/Shared%20Documents/MyTrainingTest
 >>>>>>> c396976 (Update fstab.yaml)
@@ -24,3 +25,6 @@ mountpoints:
 =======
   /:https://aftia.sharepoint.com/sites/devPete/Shared%20Documents/MyTrainingTest
 >>>>>>> 6ade878 (Update fstab.yaml)
+=======
+  /: https://aftia.sharepoint.com/sites/devPete/Shared%20Documents/MyTrainingTest
+>>>>>>> 3c9eafd (Update fstab.yaml)
