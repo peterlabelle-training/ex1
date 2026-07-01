@@ -6,5 +6,9 @@ mountpoints:
     suffix: ".html"
 =======
 /mountpoints:
+<<<<<<< HEAD
   /:https://aftia.sharepoint.com/sites/devPete/Shared%20Documents/Forms/sites/devPete/Shared%20Documents/MyTrainingTest
 >>>>>>> 2c0ef30 (Add files via upload)
+=======
+  /:https://aftia.sharepoint.com/sites/devPete/Shared%20Documents/MyTrainingTest
+>>>>>>> c396976 (Update fstab.yaml)
