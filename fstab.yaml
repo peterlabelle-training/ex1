@@ -13,6 +13,10 @@ mountpoints:
 =======
 =======
 mountpoints:
+<<<<<<< HEAD
 >>>>>>> 497dfb4 (Update fstab.yaml)
   /:https://aftia.sharepoint.com/sites/devPete/Shared%20Documents/MyTrainingTest
 >>>>>>> c396976 (Update fstab.yaml)
+=======
+  /:https://drive.google.com/drive/folders/0B9oFZl7kDySBbnJNa0tTVXFZTUU?resourcekey=0-7SjARaWxNKHXDVv7fJVYtg&usp=sharing
+>>>>>>> b0c7b2b (Update fstab.yaml)
