@@ -1,5 +1,10 @@
+<<<<<<< HEAD
 mountpoints:
   /:
     url: "https://author-p130360-e1272151.adobeaemcloud.com/bin/franklin.delivery/adobe-rnd/aem-boilerplate-xwalk/main"
     type: "markup"
     suffix: ".html"
+=======
+/mountpoints:
+  /:https://aftia.sharepoint.com/sites/devPete/Shared%20Documents/Forms/sites/devPete/Shared%20Documents/MyTrainingTest
+>>>>>>> 2c0ef30 (Add files via upload)
