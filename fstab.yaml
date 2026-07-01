@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 mountpoints:
   /:
     url: "https://author-p130360-e1272151.adobeaemcloud.com/bin/franklin.delivery/adobe-rnd/aem-boilerplate-xwalk/main"
@@ -10,5 +11,8 @@ mountpoints:
   /:https://aftia.sharepoint.com/sites/devPete/Shared%20Documents/Forms/sites/devPete/Shared%20Documents/MyTrainingTest
 >>>>>>> 2c0ef30 (Add files via upload)
 =======
+=======
+mountpoints:
+>>>>>>> 497dfb4 (Update fstab.yaml)
   /:https://aftia.sharepoint.com/sites/devPete/Shared%20Documents/MyTrainingTest
 >>>>>>> c396976 (Update fstab.yaml)
